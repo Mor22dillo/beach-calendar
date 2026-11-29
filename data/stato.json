@@ -614,7 +614,7 @@
   },
   "clubseries:117340183b7ab561": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Eccellenza F G1-J: https://clubseries.app/campionato/tappa/655\n\nCircuito: AIBVC Club Series\nCategorie: Eccellenza F\nSquadre RBT: RBT SCHOOL Play Selva Candida\nEccellenza F G1-J – squadre: RBT SCHOOL Play Selva Candida, Beach Volley World, Hero Beach Volley Blu, Ibeach Hotel Plaza Chianciano Terme, Paradise Beach City - Blu, Skyball Beach Volley School Skyball Grosseto\nIndirizzo: Via Licio Giorgieri, 50, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.8827,12.38828",
+   "description": "🔗 Dettaglio tappa:\n• Eccellenza F G1-J: https://clubseries.app/campionato/tappa/655\n\nCircuito: AIBVC Club Series\nCategorie: Eccellenza F\nSquadre RBT: RBT SCHOOL Play Selva Candida\nEccellenza F G1-J – squadre: RBT SCHOOL Play Selva Candida, Hero Beach Volley Blu, Beach Volley World, Skyball Beach Volley School Skyball Grosseto, Ibeach Hotel Plaza Chianciano Terme, Paradise Beach City - Blu\nIndirizzo: Via Licio Giorgieri, 50, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.8827,12.38828",
    "end": "2026-11-30",
    "hash": "ef272f89146e135c",
    "info": {
@@ -873,7 +873,7 @@
   },
   "clubseries:688959cd018ecaf4": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Serie C M G1-H: https://clubseries.app/campionato/tappa/639\n\nCircuito: AIBVC Club Series\nCategorie: Serie C M\nSquadre RBT: RBT SCHOOL Buena Onda\nSerie C M G1-H – squadre: Beach Volley Academy, Hero Beach Volley Blu, OBEYA SIR Safety Perugia, Paradise Beach City - Paradisus Performance Lab, RBT SCHOOL Buena Onda\nIndirizzo: Via del Fosso di Dragoncello, 201, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.753072,12.331781",
+   "description": "🔗 Dettaglio tappa:\n• Serie C M G1-H: https://clubseries.app/campionato/tappa/639\n\nCircuito: AIBVC Club Series\nCategorie: Serie C M\nSquadre RBT: RBT SCHOOL Buena Onda\nSerie C M G1-H – squadre: OBEYA SIR Safety Perugia, Hero Beach Volley Blu, Paradise Beach City - Paradisus Performance Lab, RBT SCHOOL Buena Onda, Beach Volley Academy\nIndirizzo: Via del Fosso di Dragoncello, 201, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.753072,12.331781",
    "end": "2026-11-30",
    "hash": "626dd7168e1363f5",
    "info": {
@@ -943,7 +943,7 @@
   },
   "clubseries:6d60914d6275e884": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Eccellenza M G1-N: https://clubseries.app/campionato/tappa/692\n\nCircuito: AIBVC Club Series\nCategorie: Eccellenza M\nSquadre RBT: RBT SCHOOL Real Sporting Village\nEccellenza M G1-N – squadre: Ibeach Albos Club Fregene, Beach Volley Academy, OBEYA Of Occhiali, RBT SCHOOL Real Sporting Village, Sport Sun Agrinnova, We Beach Club IBILL\nIndirizzo: Via Martiri Della Storta, 40, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.989147,12.408067",
+   "description": "🔗 Dettaglio tappa:\n• Eccellenza M G1-N: https://clubseries.app/campionato/tappa/692\n\nCircuito: AIBVC Club Series\nCategorie: Eccellenza M\nSquadre RBT: RBT SCHOOL Real Sporting Village\nEccellenza M G1-N – squadre: Beach Volley Academy, Ibeach Albos Club Fregene, OBEYA Of Occhiali, Sport Sun Agrinnova, RBT SCHOOL Real Sporting Village, We Beach Club IBILL\nIndirizzo: Via Martiri Della Storta, 40, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.989147,12.408067",
    "end": "2026-11-30",
    "hash": "65bba22378e3730e",
    "info": {
@@ -1083,7 +1083,7 @@
   },
   "clubseries:9558432ec6d3c134": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Serie C F G1-G: https://clubseries.app/campionato/tappa/943\n\nCircuito: AIBVC Club Series\nCategorie: Serie C F\nSquadre RBT: RBT SCHOOL Havana Beach Focene\nSerie C F G1-G – squadre: Hero Beach Volley Blu, Beach Volley Academy, Ibeach Hotel Plaza Chianciano Terme, Paradise Beach City - Paradisus Performance Lab, RBT SCHOOL Havana Beach Focene\nIndirizzo: Viale Egeo, 98, ROMA\nMappa: https://www.google.com/maps/search/?api=1&query=41.828894,12.454359",
+   "description": "🔗 Dettaglio tappa:\n• Serie C F G1-G: https://clubseries.app/campionato/tappa/943\n\nCircuito: AIBVC Club Series\nCategorie: Serie C F\nSquadre RBT: RBT SCHOOL Havana Beach Focene\nSerie C F G1-G – squadre: Hero Beach Volley Blu, RBT SCHOOL Havana Beach Focene, Beach Volley Academy, Ibeach Hotel Plaza Chianciano Terme, Paradise Beach City - Paradisus Performance Lab\nIndirizzo: Viale Egeo, 98, ROMA\nMappa: https://www.google.com/maps/search/?api=1&query=41.828894,12.454359",
    "end": "2026-11-30",
    "hash": "5f23b761a00b7b71",
    "info": {
@@ -2630,5 +2630,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-11-28T16:26+01:00"
+ "ultimo_controllo": "2026-11-29T16:28+01:00"
 }
