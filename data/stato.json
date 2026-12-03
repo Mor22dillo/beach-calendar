@@ -72,7 +72,7 @@
    "all_day": false,
    "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6ad5d60a352fd41bfd681568\n\nCircuito: AIBVC L2\nGenere: F\nQuota: 40 € / coppia\nScadenza iscrizioni: 04/12/2026 12:00",
    "end": "2026-12-06T15:00:00+01:00",
-   "hash": "cc51a9bbee332bb3",
+   "hash": "67f431ab563aecf4",
    "info": {
     "categorie": [
      "L2"
@@ -84,7 +84,7 @@
      "F"
     ],
     "impianto": "Borussia Village",
-    "indirizzo": "Via Franco Tosi 19",
+    "indirizzo": "",
     "links": [
      {
       "genere": "F",
@@ -97,7 +97,7 @@
     "scadenza": "2026-12-04T12:00:00+01:00",
     "sospeso": false
    },
-   "location": "Borussia Village, Via Franco Tosi 19, Roma",
+   "location": "Borussia Village, Roma",
    "start": "2026-12-06T09:00:00+01:00",
    "summary": "AIBVC L2 F · BVZ - Borussia Village",
    "url": "https://aibvc.app/tournament/6ad5d60a352fd41bfd681568"
@@ -1304,15 +1304,13 @@
   },
   "fipav:237868cbba80fe47": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Under 14 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12514\n• Under 14 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12515\n• Under 16 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12516\n• Under 16 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12557\n• Under 18 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12518\n• Under 18 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12519\n• Under 20 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12520\n• Under 20 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12521\n\nCircuito: FIPAV – Società\nCategorie: Under 14 M+F, Under 16 M+F, Under 18 M+F, Under 20 M+F\nOrganizzatore: BEACH VOLLEY ACADEMY\nLocalità: Roma",
+   "description": "🔗 Dettaglio tappa:\n• Under 18 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12518\n• Under 18 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12519\n• Under 20 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12520\n\nCircuito: FIPAV – Società\nCategorie: Under 18 M+F, Under 20 F\nOrganizzatore: BEACH VOLLEY ACADEMY\nLocalità: Roma",
    "end": "2026-12-06",
-   "hash": "c32158fd49967657",
+   "hash": "5677cb96778358ad",
    "info": {
     "categorie": [
-     "Under 14 M+F",
-     "Under 16 M+F",
      "Under 18 M+F",
-     "Under 20 M+F"
+     "Under 20 F"
     ],
     "circuito": "Società",
     "citta": "Roma",
@@ -1324,26 +1322,6 @@
     "impianto": "",
     "indirizzo": "",
     "links": [
-     {
-      "genere": "F",
-      "label": "Under 14 F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12514"
-     },
-     {
-      "genere": "M",
-      "label": "Under 14 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12515"
-     },
-     {
-      "genere": "F",
-      "label": "Under 16 F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12516"
-     },
-     {
-      "genere": "M",
-      "label": "Under 16 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12557"
-     },
      {
       "genere": "F",
       "label": "Under 18 F",
@@ -1358,11 +1336,6 @@
       "genere": "F",
       "label": "Under 20 F",
       "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12520"
-     },
-     {
-      "genere": "M",
-      "label": "Under 20 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12521"
      }
     ],
     "nome": "BEACH VOLLEY ACADEMY",
@@ -1371,8 +1344,8 @@
    },
    "location": "BEACH VOLLEY ACADEMY, Roma",
    "start": "2026-12-05",
-   "summary": "FIPAV Società · Under 14 M+F, Under 16 M+F, Under 18 M+F, Under 20 M+F · BEACH VOLLEY ACADEMY",
-   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12514"
+   "summary": "FIPAV Società · Under 18 M+F, Under 20 F · BEACH VOLLEY ACADEMY",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12518"
   },
   "fipav:25ac12a557d68c13": {
    "all_day": true,
@@ -2630,5 +2603,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-02T03:10+01:00"
+ "ultimo_controllo": "2026-12-03T08:04+01:00"
 }
