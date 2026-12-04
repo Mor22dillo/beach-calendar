@@ -410,9 +410,9 @@
   },
   "aibvc:6afc1cc7058b884cb17aa4ca": {
    "all_day": false,
-   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1cc7058b884cb17aa4ca\n\nCircuito: AIBVC CNT L1\nGenere: M\nQuota: 50 € / coppia\nScadenza iscrizioni: 04/12/2026 12:00",
-   "end": "2026-12-06T19:00:00+01:00",
-   "hash": "1c73ae5f7cc85a28",
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1cc7058b884cb17aa4ca\n\nCircuito: AIBVC CNT L1\nGenere: M\nQuota: 50 € / coppia\nScadenza iscrizioni: 04/12/2026 13:00",
+   "end": "2026-12-05T20:00:00+01:00",
+   "hash": "634fce1f9bec4131",
    "info": {
     "categorie": [
      "CNT L1"
@@ -434,17 +434,17 @@
     ],
     "nome": "CNT - Play Selva Candida",
     "quota": 50,
-    "scadenza": "2026-12-04T12:00:00+01:00",
+    "scadenza": "2026-12-04T13:00:00+01:00",
     "sospeso": false
    },
    "location": "Play Selva Candida, Via Guglielmo Girardi, 250, Roma",
-   "start": "2026-12-06T09:30:00+01:00",
+   "start": "2026-12-05T14:00:00+01:00",
    "summary": "AIBVC CNT L1 M · CNT - Play Selva Candida",
    "url": "https://aibvc.app/tournament/6afc1cc7058b884cb17aa4ca"
   },
   "aibvc:6afc1dec058b884cb17abbdf": {
    "all_day": false,
-   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1dec058b884cb17abbdf\n\nCircuito: AIBVC CNT L1\nGenere: F\nQuota: 50 € / coppia\nScadenza iscrizioni: 03/12/2026 12:00",
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1dec058b884cb17abbdf\n\nCircuito: AIBVC CNT L1\nGenere: F\nQuota: 50 € / coppia\nScadenza iscrizioni: 04/12/2026 13:00",
    "end": "2026-12-05T19:00:00+01:00",
    "hash": "8eb1c90183a2140a",
    "info": {
@@ -468,7 +468,7 @@
     ],
     "nome": "CNT -Play Selva Candida",
     "quota": 50,
-    "scadenza": "2026-12-03T12:00:00+01:00",
+    "scadenza": "2026-12-04T13:00:00+01:00",
     "sospeso": false
    },
    "location": "Play Selva Candida, Via Guglielmo Girardi, 250, Roma",
@@ -1778,28 +1778,22 @@
   },
   "fipav:64d6b38d8fbfe124": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Silver F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12609\n• Silver M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12608\n\nCircuito: FIPAV – Società\nCategorie: Silver M+F\nOrganizzatore: PARADISE BEACH CITY SSD RL\nLocalità: Roma",
+   "description": "🔗 Dettaglio tappa:\n• Silver M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12608\n\nCircuito: FIPAV – Società\nCategorie: Silver M\nOrganizzatore: PARADISE BEACH CITY SSD RL\nLocalità: Roma",
    "end": "2026-12-07",
-   "hash": "dd5462f0593e4a2f",
+   "hash": "9a4b4860ee560cea",
    "info": {
     "categorie": [
-     "Silver M+F"
+     "Silver M"
     ],
     "circuito": "Società",
     "citta": "Roma",
     "fonte": "FIPAV",
     "generi": [
-     "F",
      "M"
     ],
     "impianto": "",
     "indirizzo": "",
     "links": [
-     {
-      "genere": "F",
-      "label": "Silver F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12609"
-     },
      {
       "genere": "M",
       "label": "Silver M",
@@ -1812,8 +1806,8 @@
    },
    "location": "PARADISE BEACH CITY SSD RL, Roma",
    "start": "2026-12-06",
-   "summary": "FIPAV Società · Silver M+F · PARADISE BEACH CITY SSD RL",
-   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12609"
+   "summary": "FIPAV Società · Silver M · PARADISE BEACH CITY SSD RL",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12608"
   },
   "fipav:7b9a0522088476ce": {
    "all_day": true,
@@ -2336,13 +2330,13 @@
   },
   "fipav:d53998377ee270b2": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Master 35 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12650\n• Master 45 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12651\n\nCircuito: FIPAV – Società\nCategorie: Master 35 F, Master 45 M\nOrganizzatore: ASD BEACH VOLLEY CAMP\nLocalità: Roma",
+   "description": "🔗 Dettaglio tappa:\n• Bronze M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12826\n• Master 35 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12650\n\nCircuito: FIPAV – Società\nCategorie: Bronze M, Master 35 F\nOrganizzatore: ASD BEACH VOLLEY CAMP\nLocalità: Roma",
    "end": "2026-12-07",
-   "hash": "ca0f368c6dbbbef4",
+   "hash": "8e59f3e5234d1958",
    "info": {
     "categorie": [
-     "Master 35 F",
-     "Master 45 M"
+     "Bronze M",
+     "Master 35 F"
     ],
     "circuito": "Società",
     "citta": "Roma",
@@ -2355,14 +2349,14 @@
     "indirizzo": "",
     "links": [
      {
+      "genere": "M",
+      "label": "Bronze M",
+      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12826"
+     },
+     {
       "genere": "F",
       "label": "Master 35 F",
       "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12650"
-     },
-     {
-      "genere": "M",
-      "label": "Master 45 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12651"
      }
     ],
     "nome": "ASD BEACH VOLLEY CAMP",
@@ -2371,8 +2365,8 @@
    },
    "location": "ASD BEACH VOLLEY CAMP, Roma",
    "start": "2026-12-06",
-   "summary": "FIPAV Società · Master 35 F, Master 45 M · ASD BEACH VOLLEY CAMP",
-   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12650"
+   "summary": "FIPAV Società · Bronze M, Master 35 F · ASD BEACH VOLLEY CAMP",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12826"
   },
   "fipav:e4a2adc82fa813ac": {
    "all_day": true,
@@ -2603,5 +2597,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-03T08:04+01:00"
+ "ultimo_controllo": "2026-12-04T15:43+01:00"
 }
