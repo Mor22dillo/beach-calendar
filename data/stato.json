@@ -444,9 +444,9 @@
   },
   "aibvc:6afc1dec058b884cb17abbdf": {
    "all_day": false,
-   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1dec058b884cb17abbdf\n\nCircuito: AIBVC CNT L1\nGenere: F\nQuota: 50 € / coppia\nScadenza iscrizioni: 04/12/2026 13:00",
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1dec058b884cb17abbdf\n\nCircuito: AIBVC CNT L1\nGenere: F\nQuota: 50 € / coppia\nScadenza iscrizioni: 03/12/2026 12:00",
    "end": "2026-12-05T19:00:00+01:00",
-   "hash": "8eb1c90183a2140a",
+   "hash": "cc5c05e56f13cc1c",
    "info": {
     "categorie": [
      "CNT L1"
@@ -468,11 +468,11 @@
     ],
     "nome": "CNT -Play Selva Candida",
     "quota": 50,
-    "scadenza": "2026-12-04T13:00:00+01:00",
+    "scadenza": "2026-12-03T12:00:00+01:00",
     "sospeso": false
    },
    "location": "Play Selva Candida, Via Guglielmo Girardi, 250, Roma",
-   "start": "2026-12-05T09:30:00+01:00",
+   "start": "2026-12-05T10:00:00+01:00",
    "summary": "AIBVC CNT L1 F · CNT -Play Selva Candida",
    "url": "https://aibvc.app/tournament/6afc1dec058b884cb17abbdf"
   },
@@ -2597,5 +2597,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-04T15:43+01:00"
+ "ultimo_controllo": "2026-12-05T16:31+01:00"
 }
