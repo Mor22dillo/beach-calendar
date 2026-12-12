@@ -2717,19 +2717,18 @@
   },
   "fipav:b36518238177b299": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Beginners F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12611\n• Beginners M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12610\n\nCircuito: FIPAV – Società\nCategorie: Beginners M+F\nOrganizzatore: PARADISE BEACH CITY SSD RL\nLocalità: Roma",
+   "description": "🔗 Dettaglio tappa:\n• Beginners F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12611\n\nCircuito: FIPAV – Società\nCategorie: Beginners F\nOrganizzatore: PARADISE BEACH CITY SSD RL\nLocalità: Roma",
    "end": "2026-12-14",
-   "hash": "e25d71d5e7735007",
+   "hash": "72c0966deead44af",
    "info": {
     "categorie": [
-     "Beginners M+F"
+     "Beginners F"
     ],
     "circuito": "Società",
     "citta": "Roma",
     "fonte": "FIPAV",
     "generi": [
-     "F",
-     "M"
+     "F"
     ],
     "impianto": "",
     "indirizzo": "",
@@ -2738,11 +2737,6 @@
       "genere": "F",
       "label": "Beginners F",
       "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12611"
-     },
-     {
-      "genere": "M",
-      "label": "Beginners M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12610"
      }
     ],
     "nome": "PARADISE BEACH CITY SSD RL",
@@ -2751,7 +2745,7 @@
    },
    "location": "PARADISE BEACH CITY SSD RL, Roma",
    "start": "2026-12-13",
-   "summary": "FIPAV Società · Beginners M+F · PARADISE BEACH CITY SSD RL",
+   "summary": "FIPAV Società · Beginners F · PARADISE BEACH CITY SSD RL",
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12611"
   },
   "fipav:c3203f304cadde2c": {
@@ -3158,5 +3152,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-12T00:20+01:00"
+ "ultimo_controllo": "2026-12-12T23:00+01:00"
 }
