@@ -1082,7 +1082,7 @@
   },
   "clubseries:6478b58bb4e045fd": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Serie A F G1-A: https://clubseries.app/campionato/tappa/607\n• Serie Elite F G1-A: https://clubseries.app/campionato/tappa/608\n\nCircuito: AIBVC Club Series\nCategorie: Serie A F, Serie Elite F\nSquadre RBT: RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie A F G1-A – squadre: Urban Beach NetSin Roma, Beach Sports Chiavari, GTA - GranTeam Academy, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie Elite F G1-A – squadre: Urban Beach Ed Pro Roma, Beach Sports Chiavari, GTA - GranTeam Academy, RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni\nIndirizzo: Via Felice Lope de Vega 35, Milano\nMappa: https://www.google.com/maps/search/?api=1&query=45.439368,9.163077",
+   "description": "🔗 Dettaglio tappa:\n• Serie A F G1-A: https://clubseries.app/campionato/tappa/607\n• Serie Elite F G1-A: https://clubseries.app/campionato/tappa/608\n\nCircuito: AIBVC Club Series\nCategorie: Serie A F, Serie Elite F\nSquadre RBT: RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie A F G1-A – squadre: Urban Beach NetSin Roma, GTA - GranTeam Academy, Beach Sports Chiavari, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie Elite F G1-A – squadre: GTA - GranTeam Academy, Beach Sports Chiavari, RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni, Urban Beach Ed Pro Roma\nIndirizzo: Via Felice Lope de Vega 35, Milano\nMappa: https://www.google.com/maps/search/?api=1&query=45.439368,9.163077",
    "end": "2026-12-14",
    "hash": "fefd0b2d25183d55",
    "info": {
@@ -1509,7 +1509,7 @@
   },
   "clubseries:b07dd58d6315657c": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Serie A M G1-C: https://clubseries.app/campionato/tappa/593\n• Serie Elite M G1-C: https://clubseries.app/campionato/tappa/594\n\nCircuito: AIBVC Club Series\nCategorie: Serie A M, Serie Elite M\nSquadre RBT: RBT SCHOOL Fisiocipro, RBT SCHOOL Teti Arredamenti\nSerie A M G1-C – squadre: Real Beach, RBT SCHOOL Teti Arredamenti, Mattabel Budget Bro, Beach Volley Zone BTB Broker\nSerie Elite M G1-C – squadre: Real Beach, RBT SCHOOL Fisiocipro, Mattabel EPT, Beach Volley Zone Davino Spose\nIndirizzo: Via Toscana, 109, Pesaro\nMappa: https://www.google.com/maps/search/?api=1&query=43.902782,12.877585",
+   "description": "🔗 Dettaglio tappa:\n• Serie A M G1-C: https://clubseries.app/campionato/tappa/593\n• Serie Elite M G1-C: https://clubseries.app/campionato/tappa/594\n\nCircuito: AIBVC Club Series\nCategorie: Serie A M, Serie Elite M\nSquadre RBT: RBT SCHOOL Fisiocipro, RBT SCHOOL Teti Arredamenti\nSerie A M G1-C – squadre: Real Beach, Mattabel Budget Bro, RBT SCHOOL Teti Arredamenti, Beach Volley Zone BTB Broker\nSerie Elite M G1-C – squadre: Mattabel EPT, RBT SCHOOL Fisiocipro, Real Beach, Beach Volley Zone Davino Spose\nIndirizzo: Via Toscana, 109, Pesaro\nMappa: https://www.google.com/maps/search/?api=1&query=43.902782,12.877585",
    "end": "2026-12-14",
    "hash": "e9a6851ed3526596",
    "info": {
@@ -3152,5 +3152,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-12T23:00+01:00"
+ "ultimo_controllo": "2026-12-13T22:24+01:00"
 }
