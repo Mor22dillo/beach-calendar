@@ -758,6 +758,48 @@
    "summary": "Club Series · Over 40 F · Dabliu Eur Sport Club · RBT",
    "url": "https://clubseries.app/campionato/tappa/734"
   },
+  "clubseries:2a6d54107dead768": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Serie A M G3-A: https://clubseries.app/campionato/tappa/601\n• Serie Elite M G3-A: https://clubseries.app/campionato/tappa/602\n\nCircuito: AIBVC Club Series\nCategorie: Serie A M, Serie Elite M\nSquadre RBT: RBT SCHOOL Fisiocipro, RBT SCHOOL Teti Arredamenti\nSerie A M G3-A – squadre: Beach Volley University ALMASTEEL, RBT SCHOOL Teti Arredamenti, Beach Volley Institute CONAD CITY FALCONARA, Beach Volley School Ancona Holding General Building\nSerie Elite M G3-A – squadre: Beach Volley University BR ENERGY Bronchi Combustibili, RBT SCHOOL Fisiocipro, Beach Volley Institute Ottica Bianchelli, Beach Volley School Ancona Senior Private Banker Luca Losco\nIndirizzo: via primo maggio 56, ancona\nMappa: https://www.google.com/maps/search/?api=1&query=43.560006,13.510115",
+   "end": "2027-03-08",
+   "hash": "b0878dd343a277e0",
+   "info": {
+    "categorie": [
+     "Serie A M",
+     "Serie Elite M"
+    ],
+    "circuito": "Club Series",
+    "citta": "Ancona",
+    "club": "RBT",
+    "fonte": "AIBVC",
+    "generi": [
+     "M"
+    ],
+    "impianto": "PALABEACH ANCONA",
+    "indirizzo": "via primo maggio 56",
+    "links": [
+     {
+      "genere": "M",
+      "label": "Serie A M G3-A",
+      "url": "https://clubseries.app/campionato/tappa/601"
+     },
+     {
+      "genere": "M",
+      "label": "Serie Elite M G3-A",
+      "url": "https://clubseries.app/campionato/tappa/602"
+     }
+    ],
+    "nome": "PALABEACH ANCONA",
+    "squadre_club": [
+     "RBT SCHOOL Fisiocipro",
+     "RBT SCHOOL Teti Arredamenti"
+    ]
+   },
+   "location": "PALABEACH ANCONA, via primo maggio 56, Ancona",
+   "start": "2027-03-07",
+   "summary": "Club Series · Serie A M, Serie Elite M · PALABEACH ANCONA · Ancona · RBT",
+   "url": "https://clubseries.app/campionato/tappa/601"
+  },
   "clubseries:2b997e7f244d4249": {
    "all_day": true,
    "description": "🔗 Dettaglio tappa:\n• Promozione F G2-Z: https://clubseries.app/campionato/tappa/819\n\nCircuito: AIBVC Club Series\nCategorie: Promozione F\nSquadre RBT: RBT SCHOOL Bono Burger\nPromozione F G2-Z – squadre: Hero Beach Volley Rossa, Beach Volley Academy Effepiu', Urban Beach Ed Pro Roma White, Paradise Beach City - Gialla, RBT SCHOOL Bono Burger\nIndirizzo: Viale Egeo, 98, ROMA\nMappa: https://www.google.com/maps/search/?api=1&query=41.828894,12.454359",
@@ -1507,6 +1549,48 @@
    "summary": "Club Series · Promozione F · Paradise Empire · RBT",
    "url": "https://clubseries.app/campionato/tappa/786"
   },
+  "clubseries:aac50dd794374625": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Serie A M G2-B: https://clubseries.app/campionato/tappa/597\n• Serie Elite M G2-B: https://clubseries.app/campionato/tappa/598\n\nCircuito: AIBVC Club Series\nCategorie: Serie A M, Serie Elite M\nSquadre RBT: RBT SCHOOL Fisiocipro, RBT SCHOOL Teti Arredamenti\nSerie A M G2-B – squadre: Ibeach Hotel Plaza Chianciano Terme, RBT SCHOOL Teti Arredamenti, Noway Mestre, Beach Volley School Ancona Holding General Building\nSerie Elite M G2-B – squadre: Ibeach Hotel Plaza Chianciano Terme, RBT SCHOOL Fisiocipro, Noway Mestre, Beach Volley School Ancona Senior Private Banker Luca Losco\nIndirizzo: Via Martiri Della Storta, 40, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.989147,12.408067",
+   "end": "2027-02-08",
+   "hash": "766f47780fa996c9",
+   "info": {
+    "categorie": [
+     "Serie A M",
+     "Serie Elite M"
+    ],
+    "circuito": "Club Series",
+    "citta": "Roma",
+    "club": "RBT",
+    "fonte": "AIBVC",
+    "generi": [
+     "M"
+    ],
+    "impianto": "Pala Ibeach Casetta Bianca",
+    "indirizzo": "Via Martiri Della Storta, 40",
+    "links": [
+     {
+      "genere": "M",
+      "label": "Serie A M G2-B",
+      "url": "https://clubseries.app/campionato/tappa/597"
+     },
+     {
+      "genere": "M",
+      "label": "Serie Elite M G2-B",
+      "url": "https://clubseries.app/campionato/tappa/598"
+     }
+    ],
+    "nome": "Pala Ibeach Casetta Bianca",
+    "squadre_club": [
+     "RBT SCHOOL Fisiocipro",
+     "RBT SCHOOL Teti Arredamenti"
+    ]
+   },
+   "location": "Pala Ibeach Casetta Bianca, Via Martiri Della Storta, 40, Roma",
+   "start": "2027-02-07",
+   "summary": "Club Series · Serie A M, Serie Elite M · Pala Ibeach Casetta Bianca · RBT",
+   "url": "https://clubseries.app/campionato/tappa/597"
+  },
   "clubseries:b07dd58d6315657c": {
    "all_day": true,
    "description": "🔗 Dettaglio tappa:\n• Serie A M G1-C: https://clubseries.app/campionato/tappa/593\n• Serie Elite M G1-C: https://clubseries.app/campionato/tappa/594\n\nCircuito: AIBVC Club Series\nCategorie: Serie A M, Serie Elite M\nSquadre RBT: RBT SCHOOL Fisiocipro, RBT SCHOOL Teti Arredamenti\nSerie A M G1-C – squadre: Real Beach, Mattabel Budget Bro, RBT SCHOOL Teti Arredamenti, Beach Volley Zone BTB Broker\nSerie Elite M G1-C – squadre: Mattabel EPT, RBT SCHOOL Fisiocipro, Real Beach, Beach Volley Zone Davino Spose\nIndirizzo: Via Toscana, 109, Pesaro\nMappa: https://www.google.com/maps/search/?api=1&query=43.902782,12.877585",
@@ -1760,6 +1844,48 @@
    "summary": "Club Series · Over 50 M · Pala Ibeach Casetta Bianca · RBT",
    "url": "https://clubseries.app/campionato/tappa/760"
   },
+  "clubseries:cb1b748d1308ed59": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Serie A F G3-C: https://clubseries.app/campionato/tappa/550\n• Serie Elite F G3-C: https://clubseries.app/campionato/tappa/551\n\nCircuito: AIBVC Club Series\nCategorie: Serie A F, Serie Elite F\nSquadre RBT: RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie A F G3-C – squadre: Beach Volley University ALMASTEEL, Beach Life And Volley Soul, GTA - GranTeam Academy, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie Elite F G3-C – squadre: Beach Volley University BR ENERGY Bronchi Combustibili, Beach Life And Volley Soul, GTA - GranTeam Academy, RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni\nIndirizzo: Via Don Giovanni Minzoni, 15, Cesenatico\nMappa: https://www.google.com/maps/search/?api=1&query=44.190922,12.381037",
+   "end": "2027-03-08",
+   "hash": "21118244d87e4e7b",
+   "info": {
+    "categorie": [
+     "Serie A F",
+     "Serie Elite F"
+    ],
+    "circuito": "Club Series",
+    "citta": "Cesenatico",
+    "club": "RBT",
+    "fonte": "AIBVC",
+    "generi": [
+     "F"
+    ],
+    "impianto": "Palabvu",
+    "indirizzo": "Via Don Giovanni Minzoni, 15",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Serie A F G3-C",
+      "url": "https://clubseries.app/campionato/tappa/550"
+     },
+     {
+      "genere": "F",
+      "label": "Serie Elite F G3-C",
+      "url": "https://clubseries.app/campionato/tappa/551"
+     }
+    ],
+    "nome": "Palabvu",
+    "squadre_club": [
+     "RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni",
+     "RBT SCHOOL Ellebi Viaggi e Turismo"
+    ]
+   },
+   "location": "Palabvu, Via Don Giovanni Minzoni, 15, Cesenatico",
+   "start": "2027-03-07",
+   "summary": "Club Series · Serie A F, Serie Elite F · Palabvu · Cesenatico · RBT",
+   "url": "https://clubseries.app/campionato/tappa/550"
+  },
   "clubseries:d5a5c3833187fbce": {
    "all_day": true,
    "description": "🔗 Dettaglio tappa:\n• Over 35 F G2-D: https://clubseries.app/campionato/tappa/729\n\nCircuito: AIBVC Club Series\nCategorie: Over 35 F\nSquadre RBT: RBT SCHOOL Ellebi Viaggi e Turismo\nOver 35 F G2-D – squadre: RBT SCHOOL Ellebi Viaggi e Turismo, Urban Beach Ed Pro Roma, Hero Beach Volley Rossa, Ibeach Share My Boat\nIndirizzo: Via Licio Giorgieri, 50, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.8827,12.38828",
@@ -1794,6 +1920,48 @@
    "start": "2027-01-23",
    "summary": "Club Series · Over 35 F · Real Sporting Village · RBT",
    "url": "https://clubseries.app/campionato/tappa/729"
+  },
+  "clubseries:e3d1e2e6d8a8b679": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Serie A F G2-A: https://clubseries.app/campionato/tappa/613\n• Serie Elite F G2-A: https://clubseries.app/campionato/tappa/614\n\nCircuito: AIBVC Club Series\nCategorie: Serie A F, Serie Elite F\nSquadre RBT: RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie A F G2-A – squadre: Urban Beach NetSin Roma, Beach Life And Volley Soul, Real Beach, RBT SCHOOL Ellebi Viaggi e Turismo\nSerie Elite F G2-A – squadre: Urban Beach Ed Pro Roma, Beach Life And Volley Soul, Real Beach, RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni\nIndirizzo: via Busto Arsizio, 31, Roma\nMappa: https://www.google.com/maps/search/?api=1&query=41.996787,12.474509",
+   "end": "2027-02-08",
+   "hash": "454a0b832d5393df",
+   "info": {
+    "categorie": [
+     "Serie A F",
+     "Serie Elite F"
+    ],
+    "circuito": "Club Series",
+    "citta": "Roma",
+    "club": "RBT",
+    "fonte": "AIBVC",
+    "generi": [
+     "F"
+    ],
+    "impianto": "Ibeach Arena Dabliu",
+    "indirizzo": "via Busto Arsizio, 31",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Serie A F G2-A",
+      "url": "https://clubseries.app/campionato/tappa/613"
+     },
+     {
+      "genere": "F",
+      "label": "Serie Elite F G2-A",
+      "url": "https://clubseries.app/campionato/tappa/614"
+     }
+    ],
+    "nome": "Ibeach Arena Dabliu",
+    "squadre_club": [
+     "RBT SCHOOL Ellebi Agenzia Pratiche Auto e Assicurazioni",
+     "RBT SCHOOL Ellebi Viaggi e Turismo"
+    ]
+   },
+   "location": "Ibeach Arena Dabliu, via Busto Arsizio, 31, Roma",
+   "start": "2027-02-07",
+   "summary": "Club Series · Serie A F, Serie Elite F · Ibeach Arena Dabliu · RBT",
+   "url": "https://clubseries.app/campionato/tappa/613"
   },
   "clubseries:f034109ff63ebf50": {
    "all_day": true,
@@ -2923,6 +3091,45 @@
    "summary": "FIPAV Società · Bronze M, Master 35 F · ASD BEACH VOLLEY CAMP",
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12826"
   },
+  "fipav:d5c87418f8da8a1c": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Bronze F: https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12841\n• Bronze M: https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLM12840\n\nCircuito: FIPAV – Società\nCategorie: Bronze M+F\nOrganizzatore: ASD BEACH VOLLEY CAMP\nLocalità: Roma",
+   "end": "2027-01-04",
+   "hash": "48cee48684c893db",
+   "info": {
+    "categorie": [
+     "Bronze M+F"
+    ],
+    "circuito": "Società",
+    "citta": "Roma",
+    "fonte": "FIPAV",
+    "generi": [
+     "F",
+     "M"
+    ],
+    "impianto": "",
+    "indirizzo": "",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Bronze F",
+      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12841"
+     },
+     {
+      "genere": "M",
+      "label": "Bronze M",
+      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLM12840"
+     }
+    ],
+    "nome": "ASD BEACH VOLLEY CAMP",
+    "organizzatore": "ASD BEACH VOLLEY CAMP",
+    "provincia": "Roma"
+   },
+   "location": "ASD BEACH VOLLEY CAMP, Roma",
+   "start": "2027-01-03",
+   "summary": "FIPAV Società · Bronze M+F · ASD BEACH VOLLEY CAMP",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12841"
+  },
   "fipav:e4a2adc82fa813ac": {
    "all_day": true,
    "description": "🔗 Dettaglio tappa:\n• Silver F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12710\n• Silver M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12709\n\nCircuito: FIPAV – Società\nCategorie: Silver M+F\nOrganizzatore: BAMBOO BEACH VOLLEY S.S.D.R.L.\nLocalità: Roma",
@@ -3152,5 +3359,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-13T22:24+01:00"
+ "ultimo_controllo": "2026-12-15T02:27+01:00"
 }
