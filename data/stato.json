@@ -2579,65 +2579,26 @@
   },
   "fipav:7defd7aa806bed41": {
    "all_day": true,
-   "description": "🔗 Dettaglio tappa:\n• Under 14 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12613\n• Under 14 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12612\n• Under 16 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12614\n• Under 16 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12615\n• Under 18 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12617\n• Under 18 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12616\n• Under 20 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12618\n• Under 20 M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12619\n\nCircuito: FIPAV – Società\nCategorie: Under 14 M+F, Under 16 M+F, Under 18 M+F, Under 20 M+F\nOrganizzatore: BEACH VOLLEY ZONE S.S.D.A R.L.\nLocalità: Roma",
+   "description": "🔗 Dettaglio tappa:\n• Under 18 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12617\n\nCircuito: FIPAV – Società\nCategorie: Under 18 F\nOrganizzatore: BEACH VOLLEY ZONE S.S.D.A R.L.\nLocalità: Roma",
    "end": "2026-12-20",
-   "hash": "42278c44c31f63ac",
+   "hash": "4b678fa0ad4019a2",
    "info": {
     "categorie": [
-     "Under 14 M+F",
-     "Under 16 M+F",
-     "Under 18 M+F",
-     "Under 20 M+F"
+     "Under 18 F"
     ],
     "circuito": "Società",
     "citta": "Roma",
     "fonte": "FIPAV",
     "generi": [
-     "F",
-     "M"
+     "F"
     ],
     "impianto": "",
     "indirizzo": "",
     "links": [
      {
       "genere": "F",
-      "label": "Under 14 F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12613"
-     },
-     {
-      "genere": "M",
-      "label": "Under 14 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12612"
-     },
-     {
-      "genere": "F",
-      "label": "Under 16 F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12614"
-     },
-     {
-      "genere": "M",
-      "label": "Under 16 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12615"
-     },
-     {
-      "genere": "F",
       "label": "Under 18 F",
       "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12617"
-     },
-     {
-      "genere": "M",
-      "label": "Under 18 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12616"
-     },
-     {
-      "genere": "F",
-      "label": "Under 20 F",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12618"
-     },
-     {
-      "genere": "M",
-      "label": "Under 20 M",
-      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12619"
      }
     ],
     "nome": "BEACH VOLLEY ZONE S.S.D.A R.L.",
@@ -2646,8 +2607,8 @@
    },
    "location": "BEACH VOLLEY ZONE S.S.D.A R.L., Roma",
    "start": "2026-12-19",
-   "summary": "FIPAV Società · Under 14 M+F, Under 16 M+F, Under 18 M+F, Under 20 M+F · BEACH VOLLEY ZONE S.S.D.A R.L.",
-   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12613"
+   "summary": "FIPAV Società · Under 18 F · BEACH VOLLEY ZONE S.S.D.A R.L.",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12617"
   },
   "fipav:856c4f869a1863a3": {
    "all_day": true,
@@ -3359,5 +3320,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-16T03:14+01:00"
+ "ultimo_controllo": "2026-12-16T18:06+01:00"
 }
