@@ -378,7 +378,7 @@
    "all_day": false,
    "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6af31cbef407309ba572fea8\n\nCircuito: AIBVC L2\nGenere: M\nQuota: 40 € / coppia\nScadenza iscrizioni: 17/12/2026 12:00",
    "end": "2026-12-19T21:00:00+01:00",
-   "hash": "1ddda189b0404841",
+   "hash": "b9e4b6d2827c2f6f",
    "info": {
     "categorie": [
      "L2"
@@ -404,7 +404,7 @@
     "sospeso": false
    },
    "location": "PalaBVA, Via del Fosso di Dragoncello, 201, Roma",
-   "start": "2026-12-19T12:00:00+01:00",
+   "start": "2026-12-19T14:00:00+01:00",
    "summary": "AIBVC L2 M · PalaBVA",
    "url": "https://aibvc.app/tournament/6af31cbef407309ba572fea8"
   },
@@ -3359,5 +3359,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-15T02:27+01:00"
+ "ultimo_controllo": "2026-12-16T03:14+01:00"
 }
