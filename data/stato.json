@@ -408,6 +408,74 @@
    "summary": "AIBVC L2 M · PalaBVA",
    "url": "https://aibvc.app/tournament/6af31cbef407309ba572fea8"
   },
+  "aibvc:6af4405297f8e4a0ffd318bb": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6af4405297f8e4a0ffd318bb\n\nCircuito: AIBVC L2\nGenere: M\nQuota: 40 € / coppia\nScadenza iscrizioni: 07/01/2027 12:00",
+   "end": "2027-01-09T20:00:00+01:00",
+   "hash": "210d3461d68f8c16",
+   "info": {
+    "categorie": [
+     "L2"
+    ],
+    "circuito": "L2",
+    "citta": "Roma",
+    "fonte": "AIBVC",
+    "generi": [
+     "M"
+    ],
+    "impianto": "Play Selva Candida",
+    "indirizzo": "Via Guglielmo Girardi, 250",
+    "links": [
+     {
+      "genere": "M",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6af4405297f8e4a0ffd318bb"
+     }
+    ],
+    "nome": "Play Selva Candida",
+    "quota": 40,
+    "scadenza": "2027-01-07T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Play Selva Candida, Via Guglielmo Girardi, 250, Roma",
+   "start": "2027-01-09T09:30:00+01:00",
+   "summary": "AIBVC L2 M · Play Selva Candida",
+   "url": "https://aibvc.app/tournament/6af4405297f8e4a0ffd318bb"
+  },
+  "aibvc:6af4405a97f8e4a0ffd32489": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6af4405a97f8e4a0ffd32489\n\nCircuito: AIBVC L2\nGenere: F\nQuota: 40 € / coppia\nScadenza iscrizioni: 07/01/2027 12:00",
+   "end": "2027-01-09T20:29:00+01:00",
+   "hash": "4b6375f235a19980",
+   "info": {
+    "categorie": [
+     "L2"
+    ],
+    "circuito": "L2",
+    "citta": "Roma",
+    "fonte": "AIBVC",
+    "generi": [
+     "F"
+    ],
+    "impianto": "Play Selva Candida",
+    "indirizzo": "Via Guglielmo Girardi, 250",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6af4405a97f8e4a0ffd32489"
+     }
+    ],
+    "nome": "Play Selva Candida",
+    "quota": 40,
+    "scadenza": "2027-01-07T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Play Selva Candida, Via Guglielmo Girardi, 250, Roma",
+   "start": "2027-01-09T13:30:00+01:00",
+   "summary": "AIBVC L2 F · Play Selva Candida",
+   "url": "https://aibvc.app/tournament/6af4405a97f8e4a0ffd32489"
+  },
   "aibvc:6afc1cc7058b884cb17aa4ca": {
    "all_day": false,
    "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6afc1cc7058b884cb17aa4ca\n\nCircuito: AIBVC CNT L1\nGenere: M\nQuota: 50 € / coppia\nScadenza iscrizioni: 04/12/2026 13:00",
@@ -611,6 +679,142 @@
    "start": "2026-12-13T14:00:00+01:00",
    "summary": "AIBVC CNT L2 M · CNT LAZIO - Sport City Roma",
    "url": "https://aibvc.app/tournament/6aff6fdc830a75a3e8f55e99"
+  },
+  "aibvc:6b12e9d98ab96a72a4cd3f32": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6b12e9d98ab96a72a4cd3f32\n\nCircuito: AIBVC L2\nGenere: F\nQuota: 40 € / coppia\nScadenza iscrizioni: 08/01/2027 12:00",
+   "end": "2027-01-10T14:00:00+01:00",
+   "hash": "4e7e139c3a54b2dc",
+   "info": {
+    "categorie": [
+     "L2"
+    ],
+    "circuito": "L2",
+    "citta": "ROMA",
+    "fonte": "AIBVC",
+    "generi": [
+     "F"
+    ],
+    "impianto": "Dabliu Eur Sport Club",
+    "indirizzo": "Viale Egeo, 98",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6b12e9d98ab96a72a4cd3f32"
+     }
+    ],
+    "nome": "HERO - Dabliu Eur",
+    "quota": 40,
+    "scadenza": "2027-01-08T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Dabliu Eur Sport Club, Viale Egeo, 98, ROMA",
+   "start": "2027-01-10T09:30:00+01:00",
+   "summary": "AIBVC L2 F · HERO - Dabliu Eur",
+   "url": "https://aibvc.app/tournament/6b12e9d98ab96a72a4cd3f32"
+  },
+  "aibvc:6b12ea538ab96a72a4cd6cfa": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6b12ea538ab96a72a4cd6cfa\n\nCircuito: AIBVC L2\nGenere: M\nQuota: 40 € / coppia\nScadenza iscrizioni: 08/01/2027 12:00",
+   "end": "2027-01-10T19:00:00+01:00",
+   "hash": "675e19eaaf7f4451",
+   "info": {
+    "categorie": [
+     "L2"
+    ],
+    "circuito": "L2",
+    "citta": "ROMA",
+    "fonte": "AIBVC",
+    "generi": [
+     "M"
+    ],
+    "impianto": "Dabliu Eur Sport Club",
+    "indirizzo": "Viale Egeo, 98",
+    "links": [
+     {
+      "genere": "M",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6b12ea538ab96a72a4cd6cfa"
+     }
+    ],
+    "nome": "HERO - Dabliu Eur",
+    "quota": 40,
+    "scadenza": "2027-01-08T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Dabliu Eur Sport Club, Viale Egeo, 98, ROMA",
+   "start": "2027-01-10T14:00:00+01:00",
+   "summary": "AIBVC L2 M · HERO - Dabliu Eur",
+   "url": "https://aibvc.app/tournament/6b12ea538ab96a72a4cd6cfa"
+  },
+  "aibvc:6b21090785e57ef2a447403e": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6b21090785e57ef2a447403e\n\nCircuito: AIBVC CNT L1\nGenere: M\nQuota: 50 € / coppia\nScadenza iscrizioni: 15/01/2027 12:00",
+   "end": "2027-01-17T21:00:00+01:00",
+   "hash": "84f345c819501c2b",
+   "info": {
+    "categorie": [
+     "CNT L1"
+    ],
+    "circuito": "CNT",
+    "citta": "Roma",
+    "fonte": "AIBVC",
+    "generi": [
+     "M"
+    ],
+    "impianto": "Pala Ibeach Casetta Bianca",
+    "indirizzo": "Via Martiri Della Storta, 40",
+    "links": [
+     {
+      "genere": "M",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6b21090785e57ef2a447403e"
+     }
+    ],
+    "nome": "CNT - Palaibeach Casetta Bianca",
+    "quota": 50,
+    "scadenza": "2027-01-15T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Pala Ibeach Casetta Bianca, Via Martiri Della Storta, 40, Roma",
+   "start": "2027-01-17T13:00:00+01:00",
+   "summary": "AIBVC CNT L1 M · CNT - Palaibeach Casetta Bianca",
+   "url": "https://aibvc.app/tournament/6b21090785e57ef2a447403e"
+  },
+  "aibvc:6b21095685e57ef2a4475001": {
+   "all_day": false,
+   "description": "🔗 Dettaglio torneo: https://aibvc.app/tournament/6b21095685e57ef2a4475001\n\nCircuito: AIBVC CNT L1\nGenere: F\nQuota: 50 € / coppia\nScadenza iscrizioni: 15/01/2027 12:00",
+   "end": "2027-01-17T21:00:00+01:00",
+   "hash": "ccc7e9d8148e8001",
+   "info": {
+    "categorie": [
+     "CNT L1"
+    ],
+    "circuito": "CNT",
+    "citta": "Roma",
+    "fonte": "AIBVC",
+    "generi": [
+     "F"
+    ],
+    "impianto": "Pala Ibeach Casetta Bianca",
+    "indirizzo": "Via Martiri Della Storta, 40",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Dettaglio torneo",
+      "url": "https://aibvc.app/tournament/6b21095685e57ef2a4475001"
+     }
+    ],
+    "nome": "CNT - Palaibeach Casetta Bianca",
+    "quota": 50,
+    "scadenza": "2027-01-15T12:00:00+01:00",
+    "sospeso": false
+   },
+   "location": "Pala Ibeach Casetta Bianca, Via Martiri Della Storta, 40, Roma",
+   "start": "2027-01-17T09:30:00+01:00",
+   "summary": "AIBVC CNT L1 F · CNT - Palaibeach Casetta Bianca",
+   "url": "https://aibvc.app/tournament/6b21095685e57ef2a4475001"
   },
   "clubseries:117340183b7ab561": {
    "all_day": true,
@@ -3320,5 +3524,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-16T18:06+01:00"
+ "ultimo_controllo": "2026-12-17T13:54+01:00"
 }
