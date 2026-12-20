@@ -3216,6 +3216,45 @@
    "summary": "FIPAV Società · Gold M+F, Master 35 F, Master 45 M, Master 55 M · HERO SSD ARL",
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12593"
   },
+  "fipav:cdf09c46beb21fe9": {
+   "all_day": true,
+   "description": "🔗 Dettaglio tappa:\n• Bronze F: https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12842\n• Bronze M: https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLM12843\n\nCircuito: FIPAV – Società\nCategorie: Bronze M+F\nOrganizzatore: ASD BEACH VOLLEY CAMP\nLocalità: Roma",
+   "end": "2027-02-01",
+   "hash": "b01d4dd13b2213e2",
+   "info": {
+    "categorie": [
+     "Bronze M+F"
+    ],
+    "circuito": "Società",
+    "citta": "Roma",
+    "fonte": "FIPAV",
+    "generi": [
+     "F",
+     "M"
+    ],
+    "impianto": "",
+    "indirizzo": "",
+    "links": [
+     {
+      "genere": "F",
+      "label": "Bronze F",
+      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12842"
+     },
+     {
+      "genere": "M",
+      "label": "Bronze M",
+      "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLM12843"
+     }
+    ],
+    "nome": "ASD BEACH VOLLEY CAMP",
+    "organizzatore": "ASD BEACH VOLLEY CAMP",
+    "provincia": "Roma"
+   },
+   "location": "ASD BEACH VOLLEY CAMP, Roma",
+   "start": "2027-01-31",
+   "summary": "FIPAV Società · Bronze M+F · ASD BEACH VOLLEY CAMP",
+   "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2027/BVLF12842"
+  },
   "fipav:d53998377ee270b2": {
    "all_day": true,
    "description": "🔗 Dettaglio tappa:\n• Bronze M: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLM12826\n• Master 35 F: https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12650\n\nCircuito: FIPAV – Società\nCategorie: Bronze M, Master 35 F\nOrganizzatore: ASD BEACH VOLLEY CAMP\nLocalità: Roma",
@@ -3524,5 +3563,5 @@
    "url": "https://www.federvolley.it/campionati/beach-volley/eventi#2026/BVLF12418"
   }
  },
- "ultimo_controllo": "2026-12-19T12:56+01:00"
+ "ultimo_controllo": "2026-12-20T13:03+01:00"
 }
